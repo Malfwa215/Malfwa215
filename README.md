@@ -26,14 +26,14 @@ systems** (alternance, 2027).
 
 ## Selected projects
 
-### ESP-Blink — bare-metal ESP32
+### [ESP-Blink](https://github.com/Malfwa215/ESP-Blink) — bare-metal ESP32
 No SDK, no framework. A linker script, a boot stub in assembly, then C that
 talks to the watchdog and IO_MUX registers directly. The LED blinks; the
 interesting part is everything that had to be right before it could.
 
 `Xtensa assembly` · `linker script` · `C` · `embedded`
 
-### miniRT — ray tracer in C
+### [miniRT](https://github.com/Malfwa215/minirt2) — ray tracer in C
 A small ray tracer built on MiniLibX: spheres, planes, cylinders, hard shadows,
 coloured lights, specular highlights, bump-mapped textures, adaptive
 anti-aliasing and progressive rendering on 8 threads. Every scene file is
@@ -41,21 +41,21 @@ validated before a single pixel is drawn.
 
 `C` · `graphics` · `multithreading` · `parsing`
 
-### LibASM — x86-64 assembly library
+### [LibASM](https://github.com/Malfwa215/LibASM) — x86-64 assembly library
 `ft_strlen`, `ft_strcpy`, `ft_strcmp` written in NASM, with the same ABI
 contract as libc. Where you learn what a register window really costs.
 
 `NASM` · `x86-64` · `ABI`
 
-### HabitApp — habit tracking in Go
+### HabitApp — habit tracking in Go *(private)*
 REST API in Go: handlers, services, repository, PostgreSQL with versioned
 migrations. An exercise in layering more than in features.
 
 `Go` · `PostgreSQL` · `REST`
 
 ### 42 common core
-`Libft` · `ft_printf` · `get_next_line` · `push_swap` · `Philosophers`
-(threads and mutexes; processes and semaphores) · `Minishell` (team project).
+[`Libft`](https://github.com/Malfwa215/Libft) · [`ft_printf`](https://github.com/Malfwa215/Printf) · [`get_next_line`](https://github.com/Malfwa215/Get_next_line) · [`push_swap`](https://github.com/Malfwa215/PS) · [`Philosophers`](https://github.com/Malfwa215/Philosophers) (threads and mutexes; processes and
+semaphores) · [`Minishell`](https://github.com/Malfwa215/Minishell) (team project).
 
 `C` · `UNIX` · `pthreads` · `signals`
 
